@@ -1,8 +1,8 @@
 /* Reilly Engineering — all site data in one place. */
 window.RE = {
-  phone: "01 234 5316",
-  servicePhone: "01 234 5317",
-  address: "Unit 7, Ardcullen Business Park, Swords, Co. Dublin, K67 C4V2",
+  phone: "11111111",
+  servicePhone: "11111111",
+  address: "Unit 7, Ardcullen Business Park, Dublin 0",
   emails: { sales: "sales@reilly.ufuk.ie", service: "service@reilly.ufuk.ie", parts: "parts@reilly.ufuk.ie" },
 
   machines: [
